@@ -1,0 +1,9 @@
+# 基础依赖
+openpyxl>=3.1.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+newspaper3k>=0.2.8
+
+# 浏览器渲染模式（对付今日头条等动态页面，需安装Chrome浏览器）
+selenium>=4.0.0
+webdriver-manager>=4.0.0
